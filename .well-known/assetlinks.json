@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.storiesgabriel90_bit.twa",
+        "sha256_cert_fingerprints": ["88:C6:AE:4E:A5:98:AD:8F:64:FB:02:95:12:69:AF:49:F4:AE:5F:EF:CF:11:83:03:7F:E1:43:0E:9D:69:C7:FD"]
+      }
+    }]
