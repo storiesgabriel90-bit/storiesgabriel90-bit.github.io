@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.storiesgabriel90_bit.twa",
-        "sha256_cert_fingerprints": ["55:78:49:01:AC:43:F1:70:9A:E9:8E:1A:C6:91:A2:CB:91:1B:80:49:04:22:E5:05:A0:03:37:76:67:C4:06:63"]
+        "sha256_cert_fingerprints": ["ED:BE:0F:9C:7E:4F:91:1C:A4:28:53:4C:76:52:31:EC:84:49:A7:9F:2C:5F:F0:66:EE:FD:13:81:26:88:15:77"]
       }
     }]
